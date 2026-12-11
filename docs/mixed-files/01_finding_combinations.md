@@ -39,6 +39,6 @@ Finding the correct combination of elements **A** to **E** based on dataset para
 
 <br>
 
-<a href="/01/page01/plot1_1d.html" target="_blank">Open plot in a new tab</a>
+<a href="/stuff/page01/plot1_1d.html" target="_blank">Open plot in a new tab</a>
 
-<iframe src="/01/page01/plot1_1d.html" width="100%" height="450" style="border:none;"></iframe>
+<iframe src="/stuff/page01/plot1_1d.html" width="100%" height="450" style="border:none;"></iframe>

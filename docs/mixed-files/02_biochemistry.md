@@ -10,10 +10,10 @@
 
 <br>
 
-<a href="/01/page02/curve01.html" target="_blank">Open plot in a new tab</a>
+<a href="/stuff/page02/curve01.html" target="_blank">Open plot in a new tab</a>
 
-<iframe src="/01/page02/curve01.html" width="100%" height="500" style="border:none;"></iframe>
+<iframe src="/stuff/page02/curve01.html" width="100%" height="500" style="border:none;"></iframe>
 
 <p align="center">
-  <img src="/01/page02/curve.gif" alt="Animation of the calibration curve" style="max-width:100%; height:auto;">
+  <img src="/stuff/page02/curve.gif" alt="Animation of the calibration curve" style="max-width:100%; height:auto;">
 </p>

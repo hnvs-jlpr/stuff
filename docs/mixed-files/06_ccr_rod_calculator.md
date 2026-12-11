@@ -14,7 +14,7 @@ A daily QC and inspection tool that is interactive and easy to use.
 - **Multi-value cells:** Show multiple values of the cell in a single PDF
 - **Load and export:** Load data from text files and export it as text files
 
-<img src="/01/page06/demo_30nov2026_drum.gif" alt="QC test tool demo" style="max-width:100%; height:auto;">
+<img src="/stuff/page06/demo_30nov2026_drum.gif" alt="QC test tool demo" style="max-width:100%; height:auto;">
 
 ## CCR
 
@@ -33,20 +33,20 @@ By design, deleting data on the page will not remove it from your sheet. You wil
 
 :::
 
-<img src="/01/page06/demo_26nov2026_rod.gif" alt="CCR calculator try 05 demo" style="max-width:100%; height:auto;">
+<img src="/stuff/page06/demo_26nov2026_rod.gif" alt="CCR calculator try 05 demo" style="max-width:100%; height:auto;">
 
 ### try 04 (Offline)
 
-<img src="/01/page06/demo_21nov2026_rod.gif" alt="CCR calculator try 04 demo" style="max-width:100%; height:auto;">
+<img src="/stuff/page06/demo_21nov2026_rod.gif" alt="CCR calculator try 04 demo" style="max-width:100%; height:auto;">
 
 ### try 03
 
-<img src="/01/page06/demo_15oct2026_rod.gif" alt="CCR calculator try 03 demo" style="max-width:100%; height:auto;">
+<img src="/stuff/page06/demo_15oct2026_rod.gif" alt="CCR calculator try 03 demo" style="max-width:100%; height:auto;">
 
 ### try 02
 
-<img src="/01/page06/demo_13oct2026_rod.gif" alt="CCR calculator try 02 demo" style="max-width:100%; height:auto;">
+<img src="/stuff/page06/demo_13oct2026_rod.gif" alt="CCR calculator try 02 demo" style="max-width:100%; height:auto;">
 
 ### try 01
 
-<img src="/01/page06/demo.gif" alt="CCR calculator try 01 demo" style="max-width:100%; height:auto;">
+<img src="/stuff/page06/demo.gif" alt="CCR calculator try 01 demo" style="max-width:100%; height:auto;">
