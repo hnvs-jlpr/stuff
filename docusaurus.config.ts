@@ -128,7 +128,7 @@ const config: Config = {
               href: 'https://sites.google.com/view/index0110/',
             },
             {
-              // Plain HTML file in static/feedback/ (use href with the /01/ prefix, not "to")
+              // Plain HTML file in static/feedback/ (full https address, so the broken-link check skips it)
               label: 'Feedback',
               href: 'https://hnvs-jlpr.github.io/stuff/feedback/feedback-form.html',
             },
